@@ -48,8 +48,20 @@ One day I asked myself a question - how many books do I read during the year? I 
 35. Paweł Zbroszczyk "Dar anomalii. Księga III" (PL) 16.07.2025.
 36. Robert Batory "Synimet. Granica nieskończoności" (PL) 19.07.2025.
 37. Zeter Zelke "Zimne ognie" (PL) 26.07.2025.
-38. Anne Toole, Elmer Damaso, Bryan Valenza "Horizon Zero Dawn: Liberation" (PL: "Horizon Zero Dawn: Wyzwolenie") (comics)
-39. So Young Park "스노볼" (EN: "Snow globe", PL: "Snow globe")
+38. So Young Park "스노볼" (EN: "Snow globe", PL: "Snow globe") 30.07.2025.
+39. Peter A. Flannery "Battle Mage" (PL: "Mag bitewny") 11.08.2025.
+40. Marek Pastuszczak "Siew. Krew Feniksa" (PL) 17.08.2025.
+41. Marek Pastuszczak "Pierwsze żniwa. Krew bogów" (PL) 25.08.2025.
+42. Oliver Burkeman "Four Thousand Weeks. Time Management for Mortals" (PL: "Cztery tysiące tygodni") 01.09.2025.
+43. Marek Pastuszczak "Plony. Krew Łowczyni" (PL) 10.09.2025.
+44. Kara Swisher "Burn Book. My Tech Love Story" (PL: "Burn book. Technologia i ja. Historia miłosna") 17.09.2025.
+45. Kim Ho-yeong "불편한 편의점" (EN: "The Second Chance Convenience Store", PL: "Nietuzinkowy sklep całodobowy") 19.09.2025
+46. Kim Ho-Yeong ""불편한 편의점2" (EN: "Uncanny Convenience Store", PL: "Jeszcze bardziej nietuzinkowy sklep całodobowy") 23.09.2025.
+47. Wojciech Dutka "Anegdota" (PL) 30.09.2025.
+48. Hwang Bo-Reum "어서 오세요, 휴남동 서점입니다" (EN: "Welcome to the Hyunam-Dong Bookshop", PL: "Witajcie w księgarni Hyunam-Dong") 08.10.2025.
+49. Izumi Kizara "昨夜のカレー、明日のパン" (EN: "Last Nights's Curry, Tommorow's Bread", PL: "Wczorajsze curry, jutrzejszy chleb")
+
+Anne Toole, Elmer Damaso, Bryan Valenza "Horizon Zero Dawn: Liberation" (PL: "Horizon Zero Dawn: Wyzwolenie") (comics)
 
 *) I've read this book one chapter a day
 
@@ -72,7 +84,12 @@ One day I asked myself a question - how many books do I read during the year? I 
 15. Marcin Mortka "Żółte ślepia" (PL) (audiobook) 10.07.2025.
 16. Krzysztof Piersa "Gustloff. Tajemnica Bursztynowej Komnaty" (PL) (audiobook) 17.07.2025.
 17. Krzysztof Piersa "Riese. Tajemnica Gór Sowich" (PL) (audiobook) 25.07.2025.
-18. Miłosz Brzeziński "Biznes, czyli sztuka budowania relacji" (PL) (audiobook)
+18. Miłosz Brzeziński "Biznes, czyli sztuka budowania relacji" (PL) (audiobook) 31.07.2025.
+19. Marissa Meyer "Cress" (PL: "Cress") (audiobook) 29.08.2025.
+20. Mariusz Sieraczkiewicz "Technical leadership. Od eksperta do lidera" (PL) (audiobook) 06.09.2025.
+21. Jagna Rolska "SeeIT" (PL) (audiobook) 16.09.2025.
+22. Jagna Rolska "TakeIT" (PL) (audiobook) 29.09.2025.
+23. W & W Gregory "Dwuświat. Przedwojnie" (PL) (audiobook)
 
 ## 2024
 
@@ -131,7 +148,7 @@ One day I asked myself a question - how many books do I read during the year? I 
 51. Marcin Halski "Kres zaślepionych" (PL) 13.11.2024.
 52. Phil Knight "Shoe Dog" (PL "Sztuka zwycięstwa. Wspomnienia twórcy Nike") 21.11.2024.
 53. Wojciech Dutka "Bractwo Mandylionu" (PL) 05.12.2024.
-54. Peter A. Flannery "Decimus Fate and the Talisman of Dreams" (PL: "Decimus Fate i Talizman Marzeń") 10.12.2023.
+54. Peter A. Flannery "Decimus Fate and the Talisman of Dreams" (PL: "Decimus Fate i Talizman Marzeń") 10.12.2024.
 55. Peter A. Flannery "Decimus Fate and the Butcher of Guile" (PL: "Decimus Fate i Rzeźnik z Guile") 13.12.2024.
 56. Luiza Dobrzyńska "Pol Trek. Na dobre i na jeszcze gorsze" (PL) 19.12.2024.
 57. Baoshu 观想之宙 (EN: "The Redemption of Time", PL: "Odzyskanie czasu") 28.12.2024.
