@@ -7,6 +7,22 @@ type: page
 
 One day I asked myself a question - how many books do I read during the year? I assume it's about 40, but wanted to check it. So for the year 2018, I started writing down the books I read. I published it on twitter, but some books took me quite some time to finish (like ~1000 pages "The Way Of Kings" by Brandon Sanderson), and I forgot the numbers. So - besides publishing on twitter, I began writing down right here. The dates (when I finished reading the book) start from #4 in 2018, as I started to pay attention to them. Since 2024 I started listening to audiobooks and I made a separate section for them.
 
+## 2026
+
+### Books
+
+1. James Islington "The Shadow of What Was Lost" (PL: "Cień utraconego świata") 06.01.2026.
+2. Maciej Góra "Era cyberszpiegów" (PL) 08.01.2026.
+3. James Islington "An Echo of Things To Come" (PL: "Echo przyszłych wypadków") 22.01.2026.
+4. James Islington "The Light of All That Falls" (PL: "Blask ostatecznego kresu")
+
+### Audiobooks
+
+1. Leigh Bardugo "The Familiar" (PL: "Familiar") 15.01.2025.
+2. Andrzej Kwiecień "Metamorf" (PL) 22.01.2026.
+3. Sylwia Czubkowska "Bóg techy" (PL) 05.02.2026.
+4. Aleksandra Radomska "Mam wątpliwość" (PL)
+
 ## 2025
 
 ### Books
@@ -59,7 +75,16 @@ One day I asked myself a question - how many books do I read during the year? I 
 46. Kim Ho-Yeong ""불편한 편의점2" (EN: "Uncanny Convenience Store", PL: "Jeszcze bardziej nietuzinkowy sklep całodobowy") 23.09.2025.
 47. Wojciech Dutka "Anegdota" (PL) 30.09.2025.
 48. Hwang Bo-Reum "어서 오세요, 휴남동 서점입니다" (EN: "Welcome to the Hyunam-Dong Bookshop", PL: "Witajcie w księgarni Hyunam-Dong") 08.10.2025.
-49. Izumi Kizara "昨夜のカレー、明日のパン" (EN: "Last Nights's Curry, Tommorow's Bread", PL: "Wczorajsze curry, jutrzejszy chleb")
+49. Izumi Kizara "昨夜のカレー、明日のパン" (EN: "Last Nights's Curry, Tommorow's Bread", PL: "Wczorajsze curry, jutrzejszy chleb") 10.10.2025.
+50. Lesław Chowaniec "Baszta" (PL) 19.10.2025.
+51. Lesław Chowaniec "Brama" (PL) 27.10.2025.
+52. Lesław Chowaniec "Burza" (PL) 03.11.2025.
+53. Dominika Skoczeń "W imię boga" (PL) 13.11.2025.
+54. Dan Brown "Secret of Secrets" (PL: "Tajemnica tajemnic") 03.12.2025.
+55. Colin Bryar, Bill Carr "Working Backwards: Insights, Stories, and Secrets from Inside Amazon" (PL: "Od Z do A. Jak to zrobiliśmy? Tajniki, zasady i sekrety Amazona") 17.12.2025.
+56. Iza Ryżek "Łzy niewiernego" (PL) 20.12.2025.
+57. Tomasz Kwaśniak "Trzecia brama" (PL) 26.12.2025.
+58. Przemysław Duda "Wrzeciona snu" (PL) 31.12.2025.
 
 Anne Toole, Elmer Damaso, Bryan Valenza "Horizon Zero Dawn: Liberation" (PL: "Horizon Zero Dawn: Wyzwolenie") (comics)
 
@@ -89,14 +114,19 @@ Anne Toole, Elmer Damaso, Bryan Valenza "Horizon Zero Dawn: Liberation" (PL: "Ho
 20. Mariusz Sieraczkiewicz "Technical leadership. Od eksperta do lidera" (PL) (audiobook) 06.09.2025.
 21. Jagna Rolska "SeeIT" (PL) (audiobook) 16.09.2025.
 22. Jagna Rolska "TakeIT" (PL) (audiobook) 29.09.2025.
-23. W & W Gregory "Dwuświat. Przedwojnie" (PL) (audiobook)
+23. W & W Gregory "Dwuświat. Przedwojnie" (PL) (audiobook) 24.10.2025.
+24. Dale Carnegie "How to win friends and influence people" (PL: "Jak zdobyć przyjaciół i zjednać sobie ludzi") (audiobook) 01.11.2025.
+25. Jakub Szamałek "Woskowa maska" (PL) (audiobook) 13.11.2025.
+26. W & W Gregory "Dwuświat. Pokun" (PL) (audiobook) 03.12.2025.
+27. Remigiusz Mróz "Węzeł czasu" (PL) (audiobook) 15.12.2025.
+28. Robert Małecki "Rumor" (PL) (audiobook) 30.12.2025.
 
 ## 2024
 
 ### Books
 
 1. Michael J. Sullivan "Age of Myth" (PL: "Epoka Mitu") 02.01.2024.
-2. Toshikazu Kawaguchi (PL: "Zanim wyblakną wspomnienia") 10.01.2024.
+2. Toshikazu Kawaguchi " 思い出が消えないうちに" (EN: "Before Memory Fades", PL: "Zanim wyblakną wspomnienia") 10.01.2024.
 3. Michael J. Sullivan "Age of Swords" (PL: "Epoka Mieczy") 25.01.2024.
 4. Marcin Mortka "Pas Ilmarinena" (PL) 02.02.2024.
 5. Jordan Akpojaro, Rachel Firth, Minna Lacey "Philosophy for Beginners" (PL: "Filozofia dla początkujących") 03.02.2024.
