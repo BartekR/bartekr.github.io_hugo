@@ -14,14 +14,44 @@ One day I asked myself a question - how many books do I read during the year? I 
 1. James Islington "The Shadow of What Was Lost" (PL: "Cień utraconego świata") 06.01.2026.
 2. Maciej Góra "Era cyberszpiegów" (PL) 08.01.2026.
 3. James Islington "An Echo of Things To Come" (PL: "Echo przyszłych wypadków") 22.01.2026.
-4. James Islington "The Light of All That Falls" (PL: "Blask ostatecznego kresu")
+4. James Islington "The Light of All That Falls" (PL: "Blask ostatecznego kresu") 16.02.2026.
+5. Nathan Ballingrud "The Strange" (PL: "Dziw") 22.02.2026.
+6. Kornel Mikołajczyk "Indiańskie lato" (PL) 01.03.2026.
+7. Ewelina Wyspiańska-Trojniarz "Evi'Deth. Rytuał Krwi" (PL) 07.03.2026.
+8. Ewelina Wyspiańska-Trojniarz "Evi'Deth. Miasto bez słonca" (PL) 13.03.2026.
+9. (anthology) "Niedobrzysko" (PL) 16.03.2026.
+10. Peter A. Flannery "Aquila" (PL: "Aquila") 01.04.2026.
+11. Piotr Białasiewicz "Banał" (PL) 05.04.2026.
+12. Paweł Rzewuski "Krzywda (PL) 13.04.2026.
+13. Magdalena Wolff "Kukułka i wrona" (PL) 20.04.2026.
+14. Magdalena Wolff "Szata z piór" (PL) 01.05.2026.
+15. John Gwynne "The Shadow of the Gods" (PL: "Cień bogów") 13.05.2026.
+16. John Gwynne "The Hunger of the Gods" (PL: "Głód bogów") 28.05.2026.
+17. John Gwynne "The Fury of the Gods" (PL: "Gniew bogów")
+18. Wojciech Dutka "Wojna polska" (PL) 15.06.2026.
+19. Piotr Mroczko "Rogata zaraza" (PL) 24.06.2026.
+20. Daniel  H. Pink "Drive. The Surprising Thuth About What Motivates Us" (PL: "Drive. Kompletnie nowe spojrzenie na motywację")
+
+. Bernard Cornwell "Heretic" (PL: "Heretyk")
 
 ### Audiobooks
 
 1. Leigh Bardugo "The Familiar" (PL: "Familiar") 15.01.2025.
 2. Andrzej Kwiecień "Metamorf" (PL) 22.01.2026.
 3. Sylwia Czubkowska "Bóg techy" (PL) 05.02.2026.
-4. Aleksandra Radomska "Mam wątpliwość" (PL)
+4. Aleksandra Radomska "Mam wątpliwość" (PL) 12.02.2026.
+5. Cezary Zarski "Prekognicja. Tom 1" (PL) 26.02.2026.
+6. Franz Kafka "Der Prozeß" (EN: "The Trial", PL: "Proces") 02.03.2026.
+7. Tomasz Gordon "12 nawyków szefa doskonałego" (PL) 05.03.2026.
+8. Andrzej Kwiecień "Dori" (PL) 10.03.2026.
+9. Bernard Cornwell "Hellequin" (PL: "Rycerz") 21.03.2026.
+10. Bernard Cornwell "Vagabond" (PL: "Włóczęga") 02.04.2026.
+11. Marcin Mortka "20:32" (PL) 18.04.2026.
+12. Ewa Białołęcka "Naznaczeni błękitem" (PL) 01.05.2026.
+13. Ewa Białołęcka "Drugi krąg" (PL) 12.05.2026.
+14. Ewa Białołęcka "Kamień na szczycie" (PL) 21.05.2026.
+15. Ewa Białołęcka "Piołun i miód" (PL) 24.06.2026.
+16. Matthew Walker "Why We Sleep?" (PL: "Dlaczego śpimy?")
 
 ## 2025
 
