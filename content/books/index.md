@@ -27,10 +27,15 @@ One day I asked myself a question - how many books do I read during the year? I 
 14. Magdalena Wolff "Szata z piór" (PL) 01.05.2026.
 15. John Gwynne "The Shadow of the Gods" (PL: "Cień bogów") 13.05.2026.
 16. John Gwynne "The Hunger of the Gods" (PL: "Głód bogów") 28.05.2026.
-17. John Gwynne "The Fury of the Gods" (PL: "Gniew bogów")
+17. John Gwynne "The Fury of the Gods" (PL: "Gniew bogów") 09.06.2026.
 18. Wojciech Dutka "Wojna polska" (PL) 15.06.2026.
 19. Piotr Mroczko "Rogata zaraza" (PL) 24.06.2026.
-20. Daniel  H. Pink "Drive. The Surprising Thuth About What Motivates Us" (PL: "Drive. Kompletnie nowe spojrzenie na motywację")
+20. Daniel  H. Pink "Drive. The Surprising Thuth About What Motivates Us" (PL: "Drive. Kompletnie nowe spojrzenie na motywację") 04.07.2026.
+21. Bartosz Ejzak "Szarlatan i hermafrodyta" (PL) 09.07.2026.
+22. Joshua Ferris "Then We Came to the End" (PL: "I tak doczekaliśmy końca") 16.07.2026.
+23. Michał Organiściak "Poławiacze sunu" (PL) 24.07.2026.
+24. Michał Głowacz "Schaar" (PL) 30.07.2026.
+25. Adam Szabat "Psy wierne" (PL)
 
 . Bernard Cornwell "Heretic" (PL: "Heretyk")
 
@@ -51,7 +56,8 @@ One day I asked myself a question - how many books do I read during the year? I 
 13. Ewa Białołęcka "Drugi krąg" (PL) 12.05.2026.
 14. Ewa Białołęcka "Kamień na szczycie" (PL) 21.05.2026.
 15. Ewa Białołęcka "Piołun i miód" (PL) 24.06.2026.
-16. Matthew Walker "Why We Sleep?" (PL: "Dlaczego śpimy?")
+16. Marissa Meyer "Winter" (PL: "Winter")
+17. Matthew Walker "Why We Sleep?" (PL: "Dlaczego śpimy?")
 
 ## 2025
 
