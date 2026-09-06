@@ -2,7 +2,7 @@
 title: "Working with properties in ssisUnit"
 date: "2018-11-05"
 draft: false
-image: "2018/11/05/working-with-properties-in-ssisunit/images/DFTPropertyCommand.png"
+image: "images/DFTPropertyCommand.png"
 categories: ['Series', 'Testing', 'Learning']
 tags: ['ssisUnit']
 ---

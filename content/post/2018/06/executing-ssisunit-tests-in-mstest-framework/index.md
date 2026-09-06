@@ -2,7 +2,7 @@
 title: "Executing ssisUnit tests in MSTest framework"
 date: "2018-06-15"
 draft: false
-image: "2018/06/15/executing-ssisunit-tests-in-mstest-framework/images/TFS_TestsDetails.png"
+image: "images/TFS_TestsDetails.png"
 categories: ['Series', 'Testing', 'Learning']
 tags: ['MSTest', 'ssisUnit', 'TFS']
 ---

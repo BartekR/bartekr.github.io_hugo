@@ -2,7 +2,7 @@
 title: "Testing database connections with ssisUnit"
 date: "2018-04-13"
 draft: false
-image: "2018/04/13/testing-database-connections-with-ssisunit/images/PackageOutline.png"
+image: "images/PackageOutline.png"
 categories: ['Series', 'Testing', 'Learning']
 tags: ['SSIS', 'ssisUnit']
 ---

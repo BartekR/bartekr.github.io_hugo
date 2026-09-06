@@ -2,7 +2,7 @@
 title: "Using Connections and Datasets in ssisUnit"
 date: "2018-04-30"
 draft: false
-image: "2018/04/30/using-connections-and-datasets-in-ssisunit/images/Dataset.png"
+image: "images/Dataset.png"
 categories: ['Series', 'Testing', 'Learning']
 tags: ['SSIS', 'ssisUnit']
 ---

@@ -2,7 +2,7 @@
 title: "Using cached datasets in ssisUnit"
 date: "2018-05-31"
 draft: false
-image: "2018/05/31/using-cached-datasets-in-ssisunit/images/PersistedDatasetInSsisUnitFile.png"
+image: "images/PersistedDatasetInSsisUnitFile.png"
 categories: ['Series', 'Testing', 'Learning']
 tags: ['SSIS', 'ssisUnit']
 ---

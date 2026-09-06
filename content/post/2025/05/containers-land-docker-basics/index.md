@@ -3,7 +3,7 @@ title: "Containers Land: Docker Basics" # Title of the blog post.
 date: 2025-05-18 # Date of post creation.
 draft: false # Sets whether to render this page. Draft of true will not be rendered.
 toc: false # Controls if a table of contents should be generated for first-level links automatically.
-image: "2025/05/18/containers-land-docker-basics/images/docker_cli.png"
+image: "images/docker_cli.png"
 tags: ['docker', 'wsl2']
 categories: ['containers']
 ---

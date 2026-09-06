@@ -2,7 +2,7 @@
 title: "What's new in ssisUnit?"
 date: "2018-09-12"
 draft: false
-image: "2018/09/12/whats-new-in-ssisunit/images/ProjectConnectionStringSetup.png"
+image: "images/ProjectConnectionStringSetup.png"
 categories: ['Testing']
 tags: ['ssisUnit']
 ---

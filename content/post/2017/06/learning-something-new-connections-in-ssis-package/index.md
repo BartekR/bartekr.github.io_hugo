@@ -2,7 +2,7 @@
 title: "Learning something new: connections in SSIS package"
 date: "2017-06-25"
 draft: false
-image: "2017/06/25/learning-something-new-connections-in-ssis-package/images/DTS_ExecutablesLight.png"
+image: "images/DTS_ExecutablesLight.png"
 tags: ['internals', 'SSIS']
 categories: ['Learning', 'SSIS internals']
 ---

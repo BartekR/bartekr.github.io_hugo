@@ -2,7 +2,7 @@
 title: "Testing the loops in ssisUnit"
 date: "2018-07-10"
 draft: false
-image: "2018/07/10/testing-the-loops-in-ssisunit/images/TheForLoopTest.png"
+image: "images/TheForLoopTest.png"
 categories: ['Series', 'Testing', 'Learning']
 tags: ['SSIS', 'ssisUnit']
 ---

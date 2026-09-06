@@ -2,7 +2,7 @@
 title: "Testing SSIS Projects with ssisUnit"
 date: "2018-03-19"
 draft: false
-image: "2018/03/19/testing-ssis-projects-with-ssisunit/images/ssisUnit_HeaderImage.png"
+image: "images/ssisUnit_HeaderImage.png"
 tags: ['SQL Server 2017', 'SSIS', 'ssisUnit']
 categories: ['Learning', 'Series', 'Testing']
 ---

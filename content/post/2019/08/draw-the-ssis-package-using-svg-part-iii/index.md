@@ -2,7 +2,7 @@
 title: "Draw the SSIS Package using SVG - part III"
 date: "2019-08-07"
 draft: false
-image: "2019/08/07/draw-the-ssis-package-using-svg-part-iii/images/BoundingBoxRectangles.png"
+image: "images/BoundingBoxRectangles.png"
 tags: ['PowerShell', 'SSIS', 'SVG', 'XML', 'XSLT']
 categories: ['Learning', 'Series']
 ---

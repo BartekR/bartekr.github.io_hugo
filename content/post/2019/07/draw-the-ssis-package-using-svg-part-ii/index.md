@@ -2,7 +2,7 @@
 title: "Draw the SSIS Package using SVG - part II"
 date: "2019-07-16"
 draft: false
-image: "2019/07/16/draw-the-ssis-package-using-svg-part-ii/images/BezierCurveCalculations_Header.png"
+image: "images/BezierCurveCalculations_Header.png"
 tags: ['SSIS', 'SVG', 'XML', 'XSLT']
 categories: ['Learning', 'Series']
 ---

@@ -2,7 +2,7 @@
 title: "Setting package references in ssisUnit"
 date: "2018-07-05"
 draft: false
-image: "2018/07/05/setting-package-references-in-ssisunit/images/StorageType_MSDB.png"
+image: "images/StorageType_MSDB.png"
 categories: ['Series', 'Testing', 'Learning']
 tags: ['SSIS', 'ssisUnit']
 ---

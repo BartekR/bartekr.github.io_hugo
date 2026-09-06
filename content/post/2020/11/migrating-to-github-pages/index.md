@@ -2,7 +2,7 @@
 title: "Migrating to GitHub Pages"
 date: "2020-11-01"
 draft: false
-image: "2020/11/01/migrating-to-github-pages/images/GitHubPages.png"
+image: "images/GitHubPages.png"
 tags: ['GitHub', 'hugo', 'WordPress']
 categories: ['Not-So-Technical']
 ---

@@ -2,7 +2,7 @@
 title: "Writing ssisUnit test using API"
 date: "2018-08-13"
 draft: false
-image: "2018/08/13/writing-ssisunit-test-using-api/images/ssisUnitAPI.png"
+image: "images/ssisUnitAPI.png"
 categories: ['Series', 'Testing', 'Learning']
 tags: ['MSTest', 'SSIS', 'ssisUnit']
 ---

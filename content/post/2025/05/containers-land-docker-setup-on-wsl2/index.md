@@ -3,7 +3,7 @@ title: "Containers Land: Docker setup on WSL2" # Title of the blog post.
 date: 2025-05-01 # Date of post creation.
 draft: false # Sets whether to render this page. Draft of true will not be rendered.
 toc: false # Controls if a table of contents should be generated for first-level links automatically.
-image: "2025/05/01/containers-land-docker-setup-on-wsl2/images/containers_land_01.png"
+image: "images/containers_land_01.png"
 tags: ['docker', 'wsl2']
 categories: ['containers']
 ---

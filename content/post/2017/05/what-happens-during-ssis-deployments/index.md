@@ -2,7 +2,7 @@
 title: "What happens during SSIS deployments?"
 date: "2017-05-03"
 draft: false
-image: "2017/05/03/what-happens-during-ssis-deployments/images/internal.get_project_internal.png"
+image: "images/internal.get_project_internal.png"
 tags: ['internals', 'IsDeploymentWizard', 'ISServerExec', 'SSIS']
 categories: ['SSIS internals']
 ---
