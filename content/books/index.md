@@ -35,13 +35,17 @@ One day I asked myself a question - how many books do I read during the year? I 
 22. Joshua Ferris "Then We Came to the End" (PL: "I tak doczekaliśmy końca") 16.07.2026.
 23. Michał Organiściak "Poławiacze sunu" (PL) 24.07.2026.
 24. Michał Głowacz "Schaar" (PL) 30.07.2026.
-25. Adam Szabat "Psy wierne" (PL)
-
-. Bernard Cornwell "Heretic" (PL: "Heretyk")
+25. Adam Szabat "Psy wierne" (PL) 03.08.2026.
+26. Paulina Piontek "Gdzie nie sięgają zorze" (PL) 08.08.2026.
+27. Sylwia Błach "Pokój krwi" (PL) 12.08.2026.
+28. Mateusz Piotrowski "Zew pustki" (PL) 20.08.2026.
+29. Małgorzata Antuszewicz "Ostatnia druidka" (PL) 27.08.2026.
+30. Marcin Świątkowski "Psy Pana" (PL) 02.09.2026.
+31. Marcin Świątkowski "Księstwo Różanego Krzyża" (PL)
 
 ### Audiobooks
 
-1. Leigh Bardugo "The Familiar" (PL: "Familiar") 15.01.2025.
+1. Leigh Bardugo "The Familiar" (PL: "Familiar") 15.01.2026.
 2. Andrzej Kwiecień "Metamorf" (PL) 22.01.2026.
 3. Sylwia Czubkowska "Bóg techy" (PL) 05.02.2026.
 4. Aleksandra Radomska "Mam wątpliwość" (PL) 12.02.2026.
@@ -56,8 +60,11 @@ One day I asked myself a question - how many books do I read during the year? I 
 13. Ewa Białołęcka "Drugi krąg" (PL) 12.05.2026.
 14. Ewa Białołęcka "Kamień na szczycie" (PL) 21.05.2026.
 15. Ewa Białołęcka "Piołun i miód" (PL) 24.06.2026.
-16. Marissa Meyer "Winter" (PL: "Winter")
-17. Matthew Walker "Why We Sleep?" (PL: "Dlaczego śpimy?")
+16. Marissa Meyer "Winter" (PL: "Winter") 03.08.2026.
+17. Justyna Sosnowska "Instytut Absurdu" (PL) 23.08.2026.
+18. Bernard Cornwell "Heretic" (PL: "Heretyk") 05.09.2026.
+19. Bernard Cornwell "1356" (PL: "Łucznik")
+20. Matthew Walker "Why We Sleep?" (PL: "Dlaczego śpimy?")
 
 ## 2025
 
