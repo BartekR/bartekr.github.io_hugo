@@ -34,7 +34,7 @@ DefaultContentLanguage = "en"
 
   [params.sidebar]
     compact = true
-    subtitle = "Azure. PowerShell. SQL. DevOps.<br />1 wife. 1 kid. 4 dogs. 5 cats."
+    subtitle = "Azure. PowerShell. SQL. DevOps.<br />1 wife. 1 kid. 3 dogs. 12 cats."
 
     [params.sidebar.avatar]
       enabled = true
