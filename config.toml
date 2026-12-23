@@ -1,5 +1,5 @@
 baseURL = "https://blog.bartekr.net/"
-languageCode = "en-gb"
+locale = "en-gb"
 title = "BartekR"
 theme = "hugo-theme-stack"
 DefaultContentLanguage = "en"
