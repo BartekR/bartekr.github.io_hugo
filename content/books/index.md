@@ -41,7 +41,23 @@ One day I asked myself a question - how many books do I read during the year? I 
 28. Mateusz Piotrowski "Zew pustki" (PL) 20.08.2026.
 29. Małgorzata Antuszewicz "Ostatnia druidka" (PL) 27.08.2026.
 30. Marcin Świątkowski "Psy Pana" (PL) 02.09.2026.
-31. Marcin Świątkowski "Księstwo Różanego Krzyża" (PL)
+31. Marcin Świątkowski "Księstwo Różanego Krzyża" (PL) 07.09.2026.
+32. Marcin Świątkowski "Burzycielka twierdz" (PL) 12.09.2026.
+33. Marcin Świątkowski "Śpiewcy zła" (PL) 18.09.2026.
+34. Marshall B. Rosenberg "Nonviolent Communication: A Language of Life" (PL: "Porozumienie bez przemocy. O języku życia") 24.09.2026.
+35. Anthony Ryan "The Pariah" (PL: "Parias") 08.10.2026
+36. Anthony Ryan "The Martyr" (PL: "Męczennik") 19.10.2026.
+37. Anthony Ryan "The Traitor" (PL: "Zdrajca") 30.10.2026.
+38. Kornel Mikołajczyk "Ziggurat na głowie, a w sercu igloo" (PL) 04.11.2026.
+39. Sylwia Zapaśnik "Cienie nad Zefyrionem" (PL) 10.11.2026.
+40. Maciej Rapa "Phenomen" (PL) 17.11.2026.
+41. Maciej Rapa "Phenomen. Atrament" (PL) 28.11.2026.
+42. Przemysław Kher "Rzeźnik Edenu. Część pierwsza" (PL) 05.12.2026.
+43. Tomasz Tomczyk "Zawsze w ruchu" (PL) 09.12.2026.
+44. Grzegorz Pul "Przechodząc odciskam ślady łap" (PL) 11.12.2026.
+45. Piotr Żymełka "Carska afera" (PL) 15.12.2026.
+46. Piotr Żymełka "Amerykańska afera" (PL) 21.12.2026.
+47. Kacper Mielcarek "Mitrydat" (PL)
 
 ### Audiobooks
 
@@ -63,8 +79,14 @@ One day I asked myself a question - how many books do I read during the year? I 
 16. Marissa Meyer "Winter" (PL: "Winter") 03.08.2026.
 17. Justyna Sosnowska "Instytut Absurdu" (PL) 23.08.2026.
 18. Bernard Cornwell "Heretic" (PL: "Heretyk") 05.09.2026.
-19. Bernard Cornwell "1356" (PL: "Łucznik")
-20. Matthew Walker "Why We Sleep?" (PL: "Dlaczego śpimy?")
+19. Bernard Cornwell "1356" (PL: "Łucznik") 25.09.2026.
+20. Robert Silverberg "Dying inside" (PL: "Umierając, żyjemy") 09.10.2026.
+21. Krzysztof Spadło "Czasotorium. Jutro będie wczoraj" (PL) 29.10.2026.
+22. Krzysztof Spadło "Czasotorium. Noc Swaroga" (PL) 16.11.2026.
+23. Krzysztof Spadło "Czasotorium. Nigdy nie wrócę" (PL) 06.12.2026.
+24. Tomasz Cybulski "Syn Jaćwieży" (PL) 20.12.2026.
+25. Tomasz Cybulski "Syn Jaćwieży. Łaska pradawnych" (PL)
+26. Matthew Walker "Why We Sleep?" (PL: "Dlaczego śpimy?")
 
 ## 2025
 
